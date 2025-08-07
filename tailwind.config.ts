@@ -13,6 +13,14 @@ const config: Config = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      fontFamily: {
+        "mollie-glaston": ["var(--font-mollie-glaston), sans-serif"],
+      },
+      colors: {
+        primary: {
+          default: "#347866",
+        },
+      },
     },
   },
   plugins: [],

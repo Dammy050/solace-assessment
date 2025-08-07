@@ -1,0 +1,3 @@
+- Improve the pagination by adding features such as page size selection, direct page navigation for better control and usability.
+- Add loading skeleton screens for better perceived performance
+- Implemented infinite scroll on smaller screens to optimize user experience on mobile devices.
